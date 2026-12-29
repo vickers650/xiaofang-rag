@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-community
+langchain-huggingface
+pypdf
+faiss-cpu
+qdrant-client
+ollama
+python-dotenv
